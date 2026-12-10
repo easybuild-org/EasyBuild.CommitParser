@@ -25,7 +25,7 @@
           <PrivateAssets>all</PrivateAssets>
         </PackageReference>
         <PackageReference Include="FsToolkit.ErrorHandling" />
-        <PackageReference Include="Thoth.Json.Newtonsoft" />
+        <PackageReference Include="Thoth.Json.Core" />
     </ItemGroup>
 
 </Project>

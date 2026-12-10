@@ -25,11 +25,6 @@
         "resolved": "8.0.301",
         "contentHash": "I94+2zfAhWMJwPzVDFSlsutZvjPkaRvLVipf8b2O4AyzxKUBmevDkUBzcJBqSQNB1Ikig8xdphswoeKrObqx7Q=="
       },
-      "Fable.Core": {
-        "type": "Transitive",
-        "resolved": "4.1.0",
-        "contentHash": "NISAbAVGEcvH2s+vHLSOCzh98xMYx4aIadWacQdWPcQLploxpSQXLEe9SeszUBhbHa73KMiKREsH4/W3q4A4iA=="
-      },
       "Fixie": {
         "type": "Transitive",
         "resolved": "3.4.0",
@@ -87,21 +82,12 @@
         "resolved": "1.6.0",
         "contentHash": "COC1aiAJjCoA5GBF+QKL2uLqEBew4JsCkQmoHKbN3TlOZKa2fKLz5CpiRQKDz0RsAOEGsVKqOD5bomsXq/4STQ=="
       },
-      "Thoth.Json.Core": {
-        "type": "Transitive",
-        "resolved": "0.1.0",
-        "contentHash": "hIo4bdnbG2BOmCrUTHhScgn0aTnlGPQtmO0KiCklSHduEQV3r7SjwscvjjcbfXyc0nuPV6UOg05KHMUgiIeXjQ==",
-        "dependencies": {
-          "FSharp.Core": "5.0.0",
-          "Fable.Core": "4.1.0"
-        }
-      },
       "easybuild.commitparser": {
         "type": "Project",
         "dependencies": {
           "FSharp.Core": "[7.0.300, )",
           "FsToolkit.ErrorHandling": "[4.18.0, )",
-          "Thoth.Json.Newtonsoft": "[0.1.0, )"
+          "Thoth.Json.Core": "[0.7.1, )"
         }
       },
       "FsToolkit.ErrorHandling": {
@@ -113,16 +99,13 @@
           "FSharp.Core": "7.0.300"
         }
       },
-      "Thoth.Json.Newtonsoft": {
+      "Thoth.Json.Core": {
         "type": "CentralTransitive",
-        "requested": "[0.1.0, )",
-        "resolved": "0.1.0",
-        "contentHash": "i64dDASv8UY8oPNwvcF7UTLvXYL2C3PaTeNQ8s8Woy/pNTKud616//+0V858wcS2PyunVnyQeuiND4bfvMujhQ==",
+        "requested": "[0.7.1, )",
+        "resolved": "0.7.1",
+        "contentHash": "p9wXlx1j+mYTVCfhW91j05r7vyt2mwQKy3mOEdDrwGQu0ew3BjuOyfztzgKhdc9gGlfHrZiMyNCCJ2bCmOMp1w==",
         "dependencies": {
-          "FSharp.Core": "5.0.0",
-          "Fable.Core": "4.1.0",
-          "Newtonsoft.Json": "13.0.1",
-          "Thoth.Json.Core": "0.1.0"
+          "FSharp.Core": "5.0.2"
         }
       }
     }
