@@ -20,11 +20,12 @@
         "commit-linter"
       ]
     },
-    "easybuild.changeloggen": {
-      "version": "2.0.0",
+    "easybuild.shipit": {
+      "version": "3.3.3",
       "commands": [
-        "changelog-gen"
-      ]
+        "shipit"
+      ],
+      "rollForward": false
     }
   }
 }

@@ -3,7 +3,6 @@ module EasyBuild.Commands.Release
 open Spectre.Console.Cli
 open EasyBuild.Workspace
 open EasyBuild.Tools.DotNet
-open EasyBuild.Tools.Git
 
 type ReleaseSettings() =
     inherit CommandSettings()
@@ -15,14 +14,8 @@ type ReleaseCommand() =
     override __.Execute(context, settings) =
         Test.TestCommand().Execute(context, Test.TestSettings()) |> ignore
 
-        let newVersion = DotNet.changelogGen Workspace.``CHANGELOG.md``
-
         let nupkgPath = DotNet.pack (workingDirectory = Workspace.src.``.``)
 
-        DotNet.nugetPush nupkgPath
-
-        Git.addAll ()
-        Git.commitRelease newVersion
-        Git.push ()
+        DotNet.nugetPush (nupkgPath, skipDuplicate = true)
 
         0

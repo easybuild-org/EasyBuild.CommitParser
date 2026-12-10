@@ -24,9 +24,7 @@ let main args =
 
         config
             .AddCommand<ReleaseCommand>("release")
-            .WithDescription(
-                "Package a new version of the library and publish it to NuGet. This also updates the demo."
-            )
+            .WithDescription("Package the library and publish it to NuGet")
         |> ignore
 
     )
