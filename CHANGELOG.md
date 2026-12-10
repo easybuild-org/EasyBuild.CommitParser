@@ -1,5 +1,5 @@
 ---
-last_commit_released: 58be601e5c49d31bace4ff8626d001f5d214619b
+last_commit_released: df6ff0c9bd2faedd5263c29d1e439cfa12527fc9
 name: EasyBuild.CommitParser
 ---
 
@@ -12,6 +12,14 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 This changelog is generated using [EasyBuild.ShipIt](https://github.com/easybuild-org/EasyBuild.ShipIt).
 
 ⚠ Only edit the front matter metadata at the top of this file. All other changes will be overwritten when a new release is created.
+
+## 3.0.1 - 2026-12-10
+
+### 🐞 Bug Fixes
+
+* Depend on Thoth.Json.Core instead of Thoth.Json.Newtonsoft ([016c70f](https://github.com/easybuild-org/EasyBuild.CommitParser/commit/016c70f06b92c6f8df934fe8be66c605056ce008))
+
+<strong><small>[View changes on Github](https://github.com/easybuild-org/EasyBuild.CommitParser/compare/58be601e5c49d31bace4ff8626d001f5d214619b..df6ff0c9bd2faedd5263c29d1e439cfa12527fc9)</small></strong>
 
 ## 3.0.0 - 2024-12-02
 
